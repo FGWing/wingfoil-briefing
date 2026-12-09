@@ -141,6 +141,12 @@ Pier-logica-sectie voor de precieze grenzen.
   voorspelling ook de gerealiseerde waarnemingen (in de kleinere "12"-tabel
   met ~10-minuten-metingen, en impliciet in de hoofdgrafiek).
 - **Alleen relevant bij de OCHTENDBRIEFING** (zie sectie hieronder).
+- **EENHEID (belangrijk):** de ruwe JSON-endpoints
+  (`database/vsp_vdg_wstats.php?st=IJmuiden1` voor vandaag,
+  `database/vsp_mrg_wstats.php?st=IJmuiden2` voor morgen/overmorgen) geven
+  windsnelheid en vlaag in **m/s**. Reken om naar knopen (×1,944) voordat je
+  ze vergelijkt met Windfinder/Soarcast. (Ontdekt op 09-12-2026: eerdere
+  briefings lazen deze m/s-waarden als knopen.)
 
 ## Ochtendbriefing vs. avondbriefing
 

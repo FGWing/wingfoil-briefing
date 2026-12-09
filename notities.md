@@ -28,6 +28,7 @@ alleen "klopte niet").
 | Datum | Wijziging | Reden |
 |---|---|---|
 | _voorbeeld_ | — | — |
+| 09-12-2026 | windwaarnemingen.nl-endpoints geven m/s, niet kts; omrekening (×1,944) toegevoegd aan instructies.md | Ochtendbriefing 09-12 las m/s als kts en concludeerde ten onrechte dat de modellen 2× te hoog zaten |
 | | | |
 
 ---
