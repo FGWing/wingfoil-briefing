@@ -135,6 +135,14 @@ Pier-logica-sectie voor de precieze grenzen.
   document.querySelector('#stat').dispatchEvent(new Event('change'));
   Gebruik hierna direct get_page_text, geen screenshot nodig -- de tabel
   is gewone HTML-tekst.
+- **EENHEID (belangrijk):** de ruwe JSON-endpoints
+  (`/database/vsp_vdg_wstats.php?st=IJmuiden1` en
+  `/database/vsp_mrg_wstats.php?st=IJmuiden2`) geven wind/gust in **m/s**,
+  niet in knopen -- de site rekent pas in de browser om (×3,6/1,852 ≈ ×1,944).
+  Altijd omrekenen naar kts vóór vergelijking. (Ook Soarcast met
+  `unit=m/s` en Windfinder's ingebedde `ws`/`wg` zijn m/s.) Deze fout
+  veroorzaakte in de briefings van 9-11 dec 2026 een schijnbare
+  "modeldivergentie" van factor ~1,9.
 - Toont EEN tabel met kolom "vsp" (voorspelling) per uur voor vandaag+morgen,
   gebaseerd op een KNMI-modelrun (vermeld linksboven: "Voorspelling init: ...").
 - Cruciaal: voor uren die al voorbij zijn op de dag zelf, staan naast de
