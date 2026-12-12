@@ -140,6 +140,9 @@ Pier-logica-sectie voor de precieze grenzen.
 - Cruciaal: voor uren die al voorbij zijn op de dag zelf, staan naast de
   voorspelling ook de gerealiseerde waarnemingen (in de kleinere "12"-tabel
   met ~10-minuten-metingen, en impliciet in de hoofdgrafiek).
+- LET OP EENHEDEN: de ruwe data (bv. `database/vsp_vdg_wstats.php?st=IJmuiden1`
+  en `database/vsp_mrg_wstats.php?st=IJmuiden2`) staat in **m/s** -- altijd
+  omrekenen naar knopen (×1,944) voordat je vergelijkt met Windfinder/Soarcast.
 - **Alleen relevant bij de OCHTENDBRIEFING** (zie sectie hieronder).
 
 ## Ochtendbriefing vs. avondbriefing
