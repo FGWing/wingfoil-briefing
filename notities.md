@@ -28,6 +28,7 @@ alleen "klopte niet").
 | Datum | Wijziging | Reden |
 |---|---|---|
 | _voorbeeld_ | — | — |
+| 17-12-2026 | Eenhedenwaarschuwing toegevoegd bij windwaarnemingen.nl (ruwe endpoints in m/s, ×1,944 naar kts) | Eerdere briefings lazen m/s als kts, waardoor windwaarnemingen ~half zo hard leek en de realitycheck ten onrechte concludeerde dat de modellen overschatten |
 | | | |
 
 ---
