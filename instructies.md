@@ -104,6 +104,14 @@ Pier-logica-sectie voor de precieze grenzen.
 - Kolommen: windrichting (graden), windsnelheid (kts), gusts (max kts),
   golfrichting, golfhoogte (m), golfperiode (s), getij.
 - Gebruik dit als hoofdbron voor golfdata (enige bron met golfperiode/-hoogte).
+- Gebruik dit ook als bron voor de **temperatuur**: luchttemperatuur en
+  gevoelstemperatuur (°C) tijdens het beste venster van elke dag. Alleen ter
+  informatie (kledingkeuze): temperatuur telt NIET mee in het oordeel.
+  - De tabel toont soms maar 2 dagen. De overige dagen staan dan nog in de
+    paginabron, in de `fcData` van de forecast-URL: `at` = luchttemperatuur,
+    `fl` = gevoelstemperatuur, beide in Kelvin (°C = waarde - 273,15).
+  - Rond af op hele graden. Is er geen venster (Slecht), neem dan de waarde
+    rond 13:00. Ontbreekt de gevoelstemperatuur, laat die dan weg; niet schatten.
 
 ### 2. Soarcast — station IJmond (KNMI)
 - Draait op het KNMI Harmonie-model, specifiek voor NL-kustspots.

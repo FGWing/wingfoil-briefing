@@ -25,6 +25,7 @@ _(zelfde 3 dagen als in het Snel overzicht hierboven, dus ook hier alleen dagnaa
 ### [dag, bv. "woensdag"] — [Oordeel: Optimaal/Goed/Matig/Slecht]
 - Beste venster: **[tijdstip]** — wind [x-y] kts, gust [x-y] kts, richting [xxx]° ([classificatie])
 - Golven: [x]m / [x]s
+- 🌡️ Temperatuur: [x]°C, gevoel [x]°C
 - 🌊 Piervoorkeur: _(alleen tonen indien van toepassing)_ [Wijk aan Zee/IJmuiden] rustiger — [korte reden]
 - Bronnen: Windfinder [x] · Soarcast [x] · windwaarnemingen.nl [x] [→ eens / wijkt af]
 
